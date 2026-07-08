@@ -37,3 +37,7 @@ Firefly-docs/
 cache/
 package/
 .obsidian/
+pnpm-workspace.yaml
+.pnpm-store/v11/index.db
+.pnpm-store/v11/index.db-shm
+.pnpm-store/v11/index.db-wal
