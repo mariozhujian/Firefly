@@ -6,13 +6,13 @@ const SITE_LANG = "zh_CN";
 
 export const siteConfig: SiteConfig = {
 	// 站点标题
-	title: "Firefly",
+	title: "Mario Blog",
 
 	// 站点副标题
-	subtitle: "Demo site",
+	subtitle: "我的个人日志",
 
 	// 站点 URL
-	site_url: "https://firefly.cuteleaf.cn",
+	site_url: "https://mariolog.com",
 
 	// 站点描述
 	description:

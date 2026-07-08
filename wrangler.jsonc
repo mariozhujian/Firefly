@@ -1,8 +1,9 @@
 {
-	"name": "firefly",
-	"compatibility_date": "2025-01-01",
+	"name": "mariolog",
+	"compatibility_date": "2026-07-08",
 	"compatibility_flags": ["nodejs_compat"],
 	"assets": {
-		"directory": "./dist"
+		"directory": "./dist",
+		"not_found_handling": "404-page"
 	}
 }
